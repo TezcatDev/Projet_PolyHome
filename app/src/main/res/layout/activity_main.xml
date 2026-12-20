@@ -65,6 +65,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
             android:backgroundTint="#615F89"
+            android:onClick="CreateAccount"
             android:text="Pas de Compte ?   Inscrivez-vous" />
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
