@@ -25,8 +25,7 @@ class RegisterActivity : AppCompatActivity() {
         }
     }
     fun LoginMenu(view: View){
-        val intent= Intent(this, MainActivity::class.java)
-        startActivity(intent)
+        finish()
     }
 
     val url_register = "https://polyhome.lesmoulinsdudev.com/api/users/register"
